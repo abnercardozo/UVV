@@ -1,0 +1,111 @@
+//EXERCÍCIO 
+int main() {
+
+float L,area;
+
+printf("Digite o valor do quadrado:");
+scanf("%f", &L);
+
+area = L * L;
+
+printf("A área do quadrado é: %.2f\n", area);
+return 0;
+}
+
+//questao 2b
+//Calcular e exibir a área de um quadrado de lado (L). Área = L2
+int main() {
+
+float L,area;
+
+printf("Digite o valor do quadrado:");
+scanf("%f", &L);
+
+area = L * L;
+
+printf("A área do quadrado é: %.2f\n", area);
+return 0;
+}
+
+//Calcular e exibir a área de um retângulo de lado (L) e altura (H). Área = L * H
+
+float retangulo, altura, area;
+
+    printf("Digite o valor do lado do retangulo: ");
+    scanf("%f", &retangulo);
+
+    printf("Digite o valor da altura: ");
+    scanf("%f", &altura);
+
+    area = retangulo * altura;
+
+    printf("A area do retangulo é: %.2f\n", area);
+
+    return 0;
+}
+
+// Questão 2e) calcular e exibir o IMC de uma pessoa de altura (H) em metros e massa (M) em quilogramas, sabendo que IMC = M/H²
+
+
+int main(){
+
+float altura, massa, IMC;
+
+printf("Digite a altura (H):");
+scanf("%f", &altura);
+
+printf("Digite a massa (KG): ");
+scanf("%f",&massa);
+
+IMC = massa / (altura * altura);
+
+printf("O IMC é: %.2f\n", IMC);
+
+return 0;
+}
+
+// Questão 2a) Calcular hipotenusa de um triângulo retângulo 
+
+
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+
+    float A, B, C;
+
+    printf("Digite o valor de B: ");
+    scanf("%f", &B);
+
+    printf("Digite o valor de C: ");
+    scanf("%f", &C);
+
+    A = sqrt((B * B) + (C * C));
+
+    printf("A Hipotenusa será: %.2f\n", A);
+
+    return 0;
+}
+
+// Questão 2D) Calcular e exibir a área e o comprimento de um círculo de Raio (R) , sabendo que, area= pi * R² e Comprimento = 2 * pi * R. Declarar o valor de PI + 3.14 como constante com comando: #define 
+#include <stdio.h>
+
+#define PI 3.14
+
+int main() {
+    float R;
+    float area, comprimento;
+
+    printf("Digite o valor do raio: ");
+    scanf("%f", &R);
+
+    area = PI * R * R;
+    comprimento = 2 * PI * R;
+
+    printf("Area do circulo: %.2f\n", area);
+    printf("Comprimento do circulo: %.2f\n", comprimento);
+
+    return 0;
+}
+
+// 
